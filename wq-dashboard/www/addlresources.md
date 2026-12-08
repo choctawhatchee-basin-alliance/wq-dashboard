@@ -7,7 +7,7 @@
 
 <b>MONITORING</b>
 
-CBA Annual Water Quality Reports: <a href='https://drive.google.com/drive/folders/1brBZ_rjjmZoyKx2yQ-3c6-NkZyewAr5J?usp=sharing/' target='_blank'>link</a>
+CBAEP Annual Water Quality Reports: <a href='https://drive.google.com/drive/folders/1brBZ_rjjmZoyKx2yQ-3c6-NkZyewAr5J?usp=sharing/' target='_blank'>link</a>
 
 Florida Healthy Beaches Bacteria Sampling: <a href='https://www.floridahealth.gov/environmental-health/beach-water-quality/' target='_blank'>link</a>
 
@@ -23,7 +23,6 @@ Choctawhatchee Riverkeeper: <a href='https://choctawhatcheeriver.org/' target='_
 
 Alabama Water Watch (AWW): <a href='https://aaes.auburn.edu/alabamawaterwatch/' target='_blank'>link</a>
 
-Choctawhatchee Bay Estuary Program: <a href='https://choctawbay.org/' target='_blank'>link</a>
 
 </div>
 <div style='flex: 1;'>
