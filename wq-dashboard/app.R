@@ -6,7 +6,7 @@ source('R/global.R')
 
 # ui ----
 ui <- page_navbar(
-  title = "CBA WATER QUALITY DASHBOARD",
+  title = "CBAEP WATER QUALITY DASHBOARD",
   id = "main-nav",
   
   # Add logo
