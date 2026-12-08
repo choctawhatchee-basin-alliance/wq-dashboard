@@ -3,19 +3,18 @@
 <div class = 'col-md-8'>
 
 <div style="display: flex; align-items: center; width: 100%; gap: 10px;">
-  <img src='logo.png' style='width: 25%; min-width: 40px; max-width: 180px; height: auto;'>
-  <h2 style='margin: 0; flex: 1; text-align: center; font-size: clamp(0.9rem, 3vw, 1.8rem);'>
-    WELCOME TO THE CHOCTAWHATCHEE&nbsp;BASIN&nbsp;ALLIANCE<br>WATER QUALITY DASHBOARD!
-  </h2>
+  <div align="center">
+    <img src='logo.png' style='width: 25%; min-width: 40px; max-width: 180px; height: auto;'>
+  <h2 align="center">Choctawhatchee Basin Alliance Estuary Program<br>Water Quality Dashboard</h2>
 </div>
 <br>
 
 <img src='banner.jpg' style='width: 100%; display: block; margin: 0 auto;'>  
 <br>
            
-<p>The Choctawhatchee Basin Alliance (CBA) of Northwest Florida State College has been monitoring local waterways since its inception in 1996. Partnering with the University of Florida’s Florida LAKEWATCH program, CBA conducts monthly water quality monitoring at 140+ stations throughout the watershed, including Choctawhatchee Bay, the Choctawhatchee River, and Walton County coastal dune lakes. A dedicated team of citizen scientist volunteers - CBA’s Water Science Crew - assists CBA staff in data collection efforts.</p>
+<p>The Choctawhatchee Basin Alliance Estuary Program (CBAEP) of Northwest Florida State College monitors local waterways through its partnership with the University of Florida’s Florida LAKEWATCH program. CBAEP conducts monthly water quality monitoring at 140+ stations throughout the watershed, including Choctawhatchee Bay, the Choctawhatchee River, and Walton County coastal dune lakes. A dedicated team of citizen scientist volunteers, CBAEP’s Water Science Crew, assists staff in data collection efforts. Historical sampling as the Choctawhatchee Basin Alliance, and through Florida LAKEWATCH, provides a baseline of data beginning in the 1990's in many regions.</p>
 
-<p>This interactive dashboard presents CBA’s water quality data with several options for data summaries and visualization. Simply click the tabs at the top of the page to view:</p>
+<p>This interactive dashboard presents CBAEP’s water quality data with several options for data summaries and visualization. Simply click the tabs at the top of the page to view:</p>
  
 * <a href="#" data-nav="byarea" target="_self"><strong>By Area</strong></a>: data for a specific region (WBID) or station are displayed once selected on the map
 * <a href="#" data-nav="parmcomp" target="_self"><strong>Parameter Comparison</strong></a>:  visually compare the results of multiple parameters at once
