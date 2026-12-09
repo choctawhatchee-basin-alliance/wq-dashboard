@@ -63,7 +63,11 @@ jobs:
           sf
           testthat
           tidyverse
-
+          
+    - name: Pin bslib version
+      run: |
+        Rscript -e "install.packages('remotes'); remotes::install_version('bslib', version = '0.10.0', upgrade = 'never')"
+        
     - name: Data processing
       run: |
         R -e "
