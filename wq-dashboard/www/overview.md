@@ -2,9 +2,8 @@
 <div class = 'col-md-2'></div>
 <div class = 'col-md-8'>
 
-<div style="display: flex; align-items: center; width: 100%; gap: 10px;">
-  <div align="center">
-    <img src='CBA_EP_Logo_Web_Circle.png' style='width: 25%; min-width: 40px; max-width: 180px; height: auto;'>
+<div align="center">
+  <img src='CBA_EP_Logo_Web_Circle.png' style='width: 25%; min-width: 40px; max-width: 180px; height: auto;'>
   <h2 align="center">Choctawhatchee Basin Alliance Estuary Program<br>Water Quality Dashboard</h2>
 </div>
 <br>
