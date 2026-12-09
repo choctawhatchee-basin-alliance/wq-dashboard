@@ -10,9 +10,8 @@ jobs:
     env:
       NOAA_KEY: ${{ secrets.NOAA_KEY }}
       GOOGLE_SERVICE_ACCOUNT_KEY: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY }}
-      RSCONNECT_USER: ${{ secrets.RSCONNECT_USER }}
-      RSCONNECT_TOKEN: ${{ secrets.RSCONNECT_TOKEN }}
-      RSCONNECT_SECRET: ${{ secrets.RSCONNECT_SECRET }}
+      RSCONNECT_CLIENT_ID: ${{ secrets.RSCONNECT_CLIENT_ID }}
+      RSCONNECT_CLIENT_SECRET: ${{ secrets.RSCONNECT_CLIENT_SECRET }}
     
     steps:
     - name: Checkout repository
@@ -75,27 +74,31 @@ jobs:
         source('prep/dat_proc.R')
         "
 
-    - name: Deploy to shinyapps.io
+    - name: Deploy to Posit Connect Cloud
       run: |
         R -e "
+        # Make sure rsconnect has Connect Cloud support
+        if (!'connectCloudClientCredentials' %in% getNamespaceExports('rsconnect')) {
+          pak::pak('rstudio/rsconnect')
+        }
+
         library(rsconnect)
-        
-        # Set up rsconnect authentication
-        setAccountInfo(
-          name = Sys.getenv('RSCONNECT_USER'),
-          token = Sys.getenv('RSCONNECT_TOKEN'),
-          secret = Sys.getenv('RSCONNECT_SECRET')
+
+        # Authenticate with Posit Connect Cloud
+        connectCloudClientCredentials(
+          clientId = Sys.getenv('RSCONNECT_CLIENT_ID'),
+          clientSecret = Sys.getenv('RSCONNECT_CLIENT_SECRET'),
+          accountName = 'basinalliance',
+          name = NULL
         )
-        
-        # Deploy the app
+
+        # Deploy into the migrated content
         deployApp(
           appDir = 'wq-dashboard',
-          appName = 'wq-dashboard',
-          account = 'basinalliance',
+          appId = '01a0a5e4-9f28-0377-bb51-4b1c63300a5c',
           forceUpdate = TRUE
         )
-        "   
-
+        "
     - name: Commit and push updated files
       run: |
         git config --local user.email "action@github.com"
